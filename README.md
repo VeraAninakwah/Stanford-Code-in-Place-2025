@@ -3,7 +3,7 @@
 ## My Ocean of Time
 ## Tagline: Make This Droplet Count. Make Every Minute Count.
 
-![My Ocean of Time](images/ocean-of-time.png)
+![My Ocean of Time](My Ocean of Time.PNG)
 
 Project concept
 My Ocean of Time is a visual productivity and time-reflection application built around the idea that our days are like oceans, and every 25 minutes of focused work is a drop of water that contributes to the ocean.
